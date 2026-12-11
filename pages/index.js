@@ -1,5 +1,5 @@
 /*********************************************************************************
- * WEB422 – Assignment 2
+ * WEB422 – Assignment 3
  *
  * I declare that this assignment is my own work in accordance with Seneca's
  * Academic Integrity Policy:
@@ -8,6 +8,7 @@
  *
  * Name: Juan Diego Correa Noy Student ID: 115889248 Date: 10/11/2026
  *
+ * Vercel App (Deployed) Link:
  ********************************************************************************/
 import { useForm } from "react-hook-form";
 import { useRouter } from "next/router";
