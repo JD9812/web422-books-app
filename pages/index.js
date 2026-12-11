@@ -8,7 +8,7 @@
  *
  * Name: Juan Diego Correa Noy Student ID: 115889248 Date: 10/11/2026
  *
- * Vercel App (Deployed) Link:
+ * Vercel App (Deployed) Link: https://web422-books-app-jet.vercel.app/login
  ********************************************************************************/
 import { useForm } from "react-hook-form";
 import { useRouter } from "next/router";
